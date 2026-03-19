@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Carrinho</title>
+
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Retrô Burger</div>
+
+<nav>
+
+<a href="../index.html">Home</a>
+<a href="cardapio.html">Cardápio</a>
+
+</nav>
+
+</header>
+
+<h2 style="text-align:center;">Seu Carrinho</h2>
+
+<div id="listaCarrinho"></div>
+
+<div class="pedido">
+
+<p id="subtotal">Subtotal: R$0</p>
+
+<p>Entrega: R$10</p>
+
+<p id="total">Total: R$0</p>
+
+<div class="pagamento">
+
+<h3>Forma de pagamento</h3>
+
+<label class="opcao-pagamento">
+<input type="radio" name="pagamento" value="pix" checked>
+
+<img src="../img/download.png">
+
+<span>Pix</span>
+</label>
+
+
+<label class="opcao-pagamento">
+<input type="radio" name="pagamento" value="credito">
+
+<img src="../img/download.jpg">
+
+<span>Cartão de Crédito</span>
+</label>
+
+
+<label class="opcao-pagamento">
+<input type="radio" name="pagamento" value="entrega">
+
+<img src="../img/5899792.png">
+
+<span>Pagar na Entrega</span>
+</label>
+
+</div>
+
+<button onclick="finalizarPedido()">
+Finalizar Pedido
+</button>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="../js/script.js"></script>
+
+</body>
+</html>
